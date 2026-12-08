@@ -1,4 +1,4 @@
-import { defineContentScript } from 'wxt/sandbox';
+import { defineContentScript } from 'wxt/utils/define-content-script';
 import { domainPolicy } from '../src/stock-peek/domain-policy';
 import { StockDetector } from '../src/stock-peek/detector';
 import { DOMScanner } from '../src/stock-peek/scanner';

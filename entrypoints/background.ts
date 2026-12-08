@@ -1,4 +1,4 @@
-import { defineBackground } from 'wxt/sandbox';
+import { defineBackground } from 'wxt/utils/define-background';
 import { messageRouter } from '../src/messaging/router';
 import { storageRepository } from '../src/storage/repository';
 import { alertEngine } from '../src/services/alert-engine';
