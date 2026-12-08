@@ -6,6 +6,7 @@ allowBuilds:
 overrides:
   tar: "^8.0.0"
   node-forge: "^1.4.4"
+  cross-spawn: "^7.1.1"
   "minimatch@>=7.0.0 <11.0.1": "^11.0.1"
   tmp: ">=0.2.6"
   adm-zip: ">=0.6.1"
