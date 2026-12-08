@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@types/chrome": "^0.3.10",
-    "@types/node": "^22.10.1",
+    "@types/node": "^22.20.7",
     "@wxt-dev/module-vue": "^1.0.3",
     "typescript": "^5.7.2",
     "vitest": "^4.1.12",
