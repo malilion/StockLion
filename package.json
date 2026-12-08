@@ -23,7 +23,7 @@
     "@types/chrome": "^0.0.280",
     "@types/node": "^22.10.1",
     "@wxt-dev/module-vue": "^1.0.3",
-    "typescript": "^5.7.2",
+    "typescript": "^7.0.2",
     "vitest": "^4.1.12",
     "vue-tsc": "^2.1.10",
     "wxt": "^0.19.24"
